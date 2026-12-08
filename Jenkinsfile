@@ -1,4 +1,4 @@
-#!groovy
+#!Change according to use cases
 
 library changelog: false, identifier: "PipelineHelper"
 
